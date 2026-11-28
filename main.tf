@@ -132,7 +132,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   name                            = "tf-manual-vm"
   location                        = azurerm_resource_group.rg.location
   resource_group_name             = azurerm_resource_group.rg.name
-  size                            = "Standard_B1s"
+  size                            = "Standard_B1ms"
   network_interface_ids           = [azurerm_network_interface.nic.id]
   admin_username                  = "azureuser"
   admin_password                  = random_password.vm.result
